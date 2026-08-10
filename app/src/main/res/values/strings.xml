@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">TranslateQuest</string>
+
+    <!-- Вкладки -->
+    <string name="tab_main">Главная</string>
+    <string name="tab_settings">Настройки</string>
+
+    <!-- Кнопки -->
+    <string name="btn_stop">🟢 Стоп</string>
+    <string name="btn_init">⏳ Инициализация...</string>
+    <string name="btn_start">▶️ Старт</string>
+
+    <!-- Модель -->
+    <string name="model_missing">⚠️ Модель Vosk не установлена</string>
+    <string name="btn_download_model">🌐 Скачать модель</string>
+    <string name="btn_install_zip">📂 Из ZIP</string>
+
+    <!-- История -->
+    <string name="history_title">💬 История (%1$d)</string>
+
+    <!-- Настройки -->
+    <string name="input_hint">Введите текст...</string>
+    <string name="btn_speak">🔊 Озвучить</string>
+    <string name="btn_translate">🔄 Перевод</string>
+    <string name="enter_text_toast">Введите текст</string>
+    <string name="tts_server_label">🌐 Сервер TTS: %1$s</string>
+    <string name="tts_server_primary">Основной</string>
+    <string name="tts_server_alt">Альтернативный</string>
+    <string name="audio_channel_label">🎧 Аудио-канал: %1$s</string>
+    <string name="audio_channel_alarm">ALARM (телефон)</string>
+    <string name="audio_channel_comm">COMM (Quest3)</string>
+    <string name="volume_label">🔊 Громкость: %1$d%%</string>
+    <string name="speed_label">⏩ Скорость: %1$sx</string>
+    <string name="logs_label">📝 Логирование: %1$s</string>
+    <string name="logs_enabled">Включено</string>
+    <string name="logs_disabled">Выключено</string>
+    <string name="logs_title">📋 Логи (%1$d)</string>
+    <string name="btn_copy_logs">📋 Копировать</string>
+    <string name="btn_clear_logs">🗑 Очистить</string>
+    <string name="logs_empty">Логи пусты</string>
+
+    <!-- Toast-сообщения -->
+    <string name="capture_started">🎤 Захват запущен!</string>
+    <string name="projection_error">❌ Ошибка получения разрешения</string>
+    <string name="projection_empty">❌ Ошибка: пустой ответ от системы</string>
+    <string name="projection_denied">❌ Разрешение не получено</string>
+    <string name="model_installing">📦 Установка модели Vosk...</string>
+    <string name="model_installed">✅ Модель Vosk установлена!</string>
+    <string name="error_message">❌ Ошибка: %1$s</string>
+    <string name="service_starting">⏳ Запуск сервиса...</string>
+    <string name="service_connecting">⏳ Подключение к сервису...</string>
+    <string name="waiting_init">⏳ Подождите, инициализация...</string>
+    <string name="already_running">⚠️ Уже работает</string>
+    <string name="requesting_permission">📡 Запрос разрешения...</string>
+    <string name="capture_stopped">⏹ Остановлено</string>
+    <string name="downloading_model">🌐 Скачивание...</string>
+    <string name="model_downloaded">✅ Модель скачана!</string>
+    <string name="logs_copied">✅ Логи скопированы</string>
+    <string name="logs_cleared">🗑 Логи очищены</string>
+
+    <!-- Уведомления -->
+    <string name="notification_title">🎤 TranslateQuest</string>
+    <string name="notification_init">Инициализация...</string>
+    <string name="notification_ready">Готов к работе</string>
+    <string name="notification_request_permission">🎤 Запрос разрешения...</string>
+    <string name="notification_no_projection">❌ Нет MediaProjection</string>
+    <string name="notification_capturing">🎤 Распознавание речи...</string>
+    <string name="notification_error">❌ Ошибка: %1$s</string>
+    <string name="notification_stopped">⏹ Остановлено</string>
+</resources>

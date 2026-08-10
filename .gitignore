@@ -1,0 +1,22 @@
+# ===== Gradle =====
+.gradle/
+build/
+**/build/
+
+# ===== Локальная конфигурация (личные данные) =====
+local.properties
+
+# ===== IDE =====
+.idea/
+*.iml
+.cxx/
+.externalNativeBuild/
+captures/
+
+# ===== ОС =====
+.DS_Store
+Thumbs.db
+
+# ===== Личные рабочие файлы =====
+.gigacode/
+AGENTS.md
